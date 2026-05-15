@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: skills-app
-          image: 959546961918.dkr.ecr.ap-northeast-2.amazonaws.com/skills-app
+          image: 119030453180.dkr.ecr.ap-northeast-2.amazonaws.com/skills-app
           ports:
             - containerPort: 80
               name: http
